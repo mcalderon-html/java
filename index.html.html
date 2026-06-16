@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Mantenimiento de PC</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #000000, #1a1a2e, #16213e);
+  color: #eaeaea;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Título principal neon */
+h1 {
+  text-align: center;
+  font-size: 50px;
+  color: #0ff;
+  animation: neon 1s infinite alternate;
+}
+
+/* efecto neon */
+@keyframes neon {
+  from {
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+  }
+  to {
+    text-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+  }
+}
+
+/* subtítulos */
+h2 {
+  margin-top: 30px;
+  color: #00ffcc;
+  border-left: 5px solid #00ffcc;
+  padding-left: 10px;
+}
+
+/* animación crecer */
+.titulo-animado {
+  text-align: center;
+  animation: crecer 3s infinite;
+}
+
+@keyframes crecer {
+  0% { opacity: 0; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
+/* contenedor de pasos */
+.paso {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  box-shadow: 0px 0px 15px rgba(0,255,255,0.2);
+  transition: transform 0.3s;
+}
+
+.paso:hover {
+  transform: scale(1.03);
+}
+
+/* imágenes */
+img {
+  width: 100%;
+  border-radius: 15px;
+  margin: 15px 0;
+  box-shadow: 0px 0px 20px black;
+}
+
+/* párrafos */
+p {
+  line-height: 1.6;
+}
+
+/* texto que se mueve */
+.mover {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-bottom: 20px;
+}
+
+.mover span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: moverTexto 10s linear infinite;
+  color: yellow;
+  font-size: 20px;
+}
+
+@keyframes moverTexto {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="mover">
+  <span> Aplicación Java Usuario </span>
+</div>
+
+<div class="paso">
+    <h2>1. Diseñar el form para poder ingresar </h2>
+    <p> Agregar 2 labels, para indicar en donde se deben colocar los datos, agregar un textfield y su nombre de variable será txtNombre y un passswordfield, su nombre de variable será txtPassword y 2 button para ingresar y uno para salir.</p>
+    <img src="https://imgur.com/4xAYh1M.png">
+</div>
+
+<div class="paso">
+    <h2>2. Codificar el botón "Ingresar" y "impiar" </h2>
+    <p>Antes se crea un nuevo Form, el que será al que ingresemos al darle click al botón "ingresar".
+Luego, en el botón de "Ingresar" en ActionPerformed, se coloca este código y para el de "Limpiar" en ActionPerformed el siguiente código. </p>
+    <img src="https://imgur.com/r1xwzlZ.png">
+</div>
+
+<div class="mover">
+  <span> Aplicación Cotización </span>
+</div>
+
+<div class="paso">
+    <h2>3. Diseñar la aplicación </h2>
+    <p>En el nuevo Form, diseñamos la aplicación con paneles, radiobuttons, buttons, labels y buttongroup.
+A cada radiobutton cambiamos el nombre de la variabe para identifcarlos más fácil. Al label del costo le cambiamos el nombre de la variable a lblCosto.</p>
+    <img src="https://imgur.com/C7wo8rL.png">
+</div>
+
+<div class="paso">
+    <h2>4. Crear variable, codificar radiobuttons y el lblCosto. </h2>
+    <p> Antes de empezar a codificar los radiobuttons debemos crear una variable de los precios para los radiobuttons.
+</p>
+    <img src="https://imgur.com/w6DHvmv.png">
+<p> 
+Ahora codificamos cada radiobutton en ActionPerformed, agregando la variable y su costo 
+</p>
+<img src="https://imgur.com/buUkPX1.png">
+</div>
+
+
+
+<div class="paso">
+    <h2>5. Codificar los buttons </h2>
+    <p> Al presionar el button "Cotizar" mostrará el resultado total + IVA, y el button "Salir" regresará al Form anterior.</p>
+    <img src="https://imgur.com/0q568lp.png"> </p>
+</div>
+
+</body>
+</html>
